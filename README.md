@@ -5,6 +5,14 @@ Privacy-first, real-time emergency blood donor matching.
 
 This is the same app, UI and API as the original AI-generated project, reorganised into a standard MERN layout and written in plain JavaScript.
 
+## Live demo
+
+**[bloodbuddy-mern.onrender.com](https://bloodbuddy-mern.onrender.com)**
+
+Hosted on Render's free tier for this academic project — it's a college demo, not a real medical service.
+
+> ⚠️ The free tier sleeps after ~15 minutes of inactivity. The first request afterwards can take 30–60 seconds to wake it up.
+
 ## Quick start
 
 You need Node 20+ and a MongoDB (local install, or a free [Atlas](https://www.mongodb.com/atlas) cluster).
